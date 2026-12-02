@@ -16,10 +16,10 @@
 
 @font-face {
   font-family: "Portfolio Impact";
-  src: url("/assets/fonts/impact.ttf") format("truetype");
+  src: url("./assets/fonts/impact.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
-  font-display: swap;
+  font-display: block;
 }
 
 /* EACH SECTION: TOP, RIGHT, BOTTOM, LEFT */
@@ -72,13 +72,19 @@ h1 {
 }
 
 h2 {
-  font-family: "Portfolio Impact";
+  /* font-family: "Portfolio Impact"; */
   font-size: var(--heading-size);
   font-weight: 400;
   line-height: 1.08;
   text-transform: uppercase;
   margin-bottom: 32px;
   overflow-wrap: break-word;
+}
+
+h2,
+.kinetic-text {
+  font-family: "Portfolio Impact", Impact, sans-serif;
+  font-weight: 400;
 }
 
 .tools_container {
